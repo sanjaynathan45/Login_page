@@ -1,16 +1,12 @@
-# login_page
+# Login Page Application
 
-A new Flutter project.
+## Description
+A basic login and signup application with user authentication.
 
-## Getting Started
+## Features
+- Login and Signup functionality
+- Form validation
+- Simple UI design
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+- Flutter / Dart (or update if different)
